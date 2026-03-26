@@ -1,0 +1,13 @@
+{
+  "name": "@uqsp/plugin-qubit-core",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": { "build": "tsc" },
+  "dependencies": {
+    "@uqsp/shared-schema": "workspace:*",
+    "@uqsp/plugin-sdk": "workspace:*",
+    "@uqsp/math": "workspace:*"
+  },
+  "devDependencies": { "typescript": "^5.0.0" }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "@uqsp/worker-runtime",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@uqsp/plugin-wave-grid": "workspace:*",
+    "@uqsp/shared-schema": "workspace:*",
+    "@uqsp/core": "workspace:*",
+    "@uqsp/plugin-qubit-core": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
